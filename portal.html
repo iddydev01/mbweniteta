@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mbweniteta High School</title>
+    <!-- Load security scripts first -->
+    <script src="security.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Utility Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-left">
+                <span>📞 Tel: 0693338484 / 0714797986</span>
+                <span>✉️ info@mbwenitetahigh.ac.tz</span>
+            </div>
+            <div class="top-bar-right">
+                <a href="portal.html">MbweniSmart Portal</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="logo-area">
+                <h1>MBWENITETA <span>HIGH SCHOOL</span></h1>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="academics.html">Academics</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                    <li><a href="#">School Life</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </button>
+        </div>
+    </header>
+
+    <!-- Warning Banner -->
+    <div class="alert-banner">
+        ⚠️ IMPORTANT NOTICE: Parents, guardians, and students are advised to keep their portal passwords confidential. Report any platform concerns to our official support desk.
+    </div>
+
+    <!-- MAIN PORTAL AREA -->
+    <div class="container">
+        
+        <!-- Login Form Screen -->
+        <div id="portalLoginArea" class="portal-card">
+            <h3>MbweniSmart</h3>
+            <p style="color: #718096; margin-bottom: 25px; font-size: 0.95rem;">Enter your registration number and secure password to view progress reports.</p>
+            <form id="portalLoginForm">
+                <div class="form-group">
+                    <label for="regNo">Student Registration No.</label>
+                    <input type="text" id="regNo" class="form-control" placeholder="S4223/0001/2025" required>
+                </div>
+                <div class="form-group">
+                    <label for="portalPassword">Portal Password</label>
+                    <input type="password" id="portalPassword" class="form-control" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="btn" style="border: none; width: 100%; margin-top: 10px;">Secure Login</button>
+            </form>
+            <p style="font-size: 0.8rem; color: #a0aec0; margin-top: 15px;">Default Login: Registration No. (any text) & password (any text).</p>
+        </div>
+
+        <!-- Student Dashboard Screen (Hidden initially) -->
+        <div id="portalDashboardArea" class="portal-dashboard hidden">
+            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #edf2f7; padding-bottom: 15px; margin-bottom: 20px;">
+                <h3 style="color: var(--primary-color);">Student Academic Progress Dashboard</h3>
+                <button id="portalLogoutBtn" class="btn" style="padding: 6px 15px; font-size: 0.85rem; background-color: var(--alert-color); color: var(--white); border: none;">Logout</button>
+            </div>
+
+            <!-- Student Demographics -->
+            <div class="student-info-grid">
+                <div class="student-info-item">
+                    <span>Student Full Name</span>
+                    <strong>Sajida Juma Ramadhani</strong>
+                </div>
+                <div class="student-info-item">
+                    <span>Registration Number</span>
+                    <strong id="displayRegNo">S4223/0001/2025</strong>
+                </div>
+                <div class="student-info-item">
+                    <span>Academic Form</span>
+                    <strong>Form Five (A-Level)</strong>
+                </div>
+                <div class="student-info-item">
+                    <span>Combination</span>
+                    <strong>CBG (Chem, Bio, Geog)</strong>
+                </div>
+            </div>
+
+            <!-- Mock Progress Terminal Card -->
+            <h4 style="color: var(--primary-color);">Terminal Examination Results (Mock Record)</h4>
+            <table class="portal-table">
+                <thead>
+                    <tr>
+                        <th>Subject Name</th>
+                        <th>Continuous Assessment (CA) / 40</th>
+                        <th>Final Exam / 60</th>
+                        <th>Total Score / 100</th>
+                        <th>Grade</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Chemistry</td>
+                        <td>34</td>
+                        <td>48</td>
+                        <td>82</td>
+                        <td style="font-weight: bold; color: #2f855a;">A</td>
+                    </tr>
+                    <tr>
+                        <td>Biology</td>
+                        <td>31</td>
+                        <td>45</td>
+                        <td>76</td>
+                        <td style="font-weight: bold; color: #2f855a;">B</td>
+                    </tr>
+                    <tr>
+                        <td>Geography</td>
+                        <td>36</td>
+                        <td>50</td>
+                        <td>86</td>
+                        <td style="font-weight: bold; color: #2f855a;">A</td>
+                    </tr>
+                    <tr>
+                        <td>General Studies (GS)</td>
+                        <td>28</td>
+                        <td>41</td>
+                        <td>69</td>
+                        <td style="font-weight: bold; color: #d69e2e;">C</td>
+                    </tr>
+                    <tr>
+                        <td>Basic Applied Mathematics (BAM)</td>
+                        <td>29</td>
+                        <td>42</td>
+                        <td>71</td>
+                        <td style="font-weight: bold; color: #2f855a;">B</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer style="margin-top: 80px;">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h5>About Mbweniteta</h5>
+                    <p>A trusted community school based in Kinondoni, Dar es Salaam, driving student excellence in standard national examinations and personal discipline.</p>
+                </div>
+                <div class="footer-col">
+                    <h5>Quick Links</h5>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="admissions.html">Admissions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>Contact Information</h5>
+                    <p>📍 Mbweni Teta, Kinondoni MC</p>
+                    <p>Dar es Salaam, Tanzania</p>
+                    <p>📞 Phone: 0693338484 / 0714797986</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Mbweniteta High School. All rights reserved. Managed with a focus on safe and transparent educational delivery.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
