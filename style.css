@@ -742,6 +742,10 @@ footer {
     cursor: pointer;
     transition: color 0.2s;
     user-select: none;
+    background: transparent;
+    border: none;
+    padding: 0;
+    line-height: 1;
 }
 
 .modal-close:hover {
